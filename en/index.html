@@ -1,161 +1,73 @@
-<!DOCTYPE html>
-
-<html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Lives 2026 — AI Services Business · ARCKHÉ AI</title>
-<style>
-  :root{
-    --bg:#0D1321;--panel:#1D2D44;--line:#3E5C76;--ink:#F0EBD8;--muted:#748CAB;
-    --accent:#6C67BD;--code:#2EC4B6;
-    --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-    --mono:ui-monospace,"JetBrains Mono","Cascadia Mono",monospace;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
-  header.top{padding:24px 0;border-bottom:1px solid rgba(62,92,118,.4)}
-  header.top .wrap{display:flex;align-items:center;gap:10px}
-  .mark{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--accent);text-decoration:none;font-weight:700}
-  .pro{background:var(--accent);color:#0D1321;border-radius:4px;padding:2px 7px;font-size:10px;font-weight:700;letter-spacing:.1em;text-decoration:none}
-  .crumb{color:var(--muted);font-size:12px;font-family:var(--mono);border-left:1px solid var(--line);padding-left:10px}
-  .hero{padding:9vh 0 6vh;position:relative;overflow:hidden}
-  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 45% at 80% 15%,rgba(255,195,0,.10),transparent 60%)}
-  .hero .wrap{position:relative}
-  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
-  h1{font-size:clamp(32px,5.4vw,54px);line-height:1.06;letter-spacing:-.02em;margin:0 0 18px;max-width:20ch;font-weight:800}
-  h1 em{font-style:normal;color:var(--accent)}
-  .lead{font-size:clamp(16px,1.9vw,19px);color:var(--muted);max-width:56ch;margin:0}
-  .lead b{color:var(--ink)}
-  .lives{display:grid;gap:26px;padding:5vh 0 8vh}
-  .live{background:var(--panel);border:1px solid rgba(62,92,118,.55);border-radius:18px;overflow:hidden}
-  .live video{display:block;width:100%;aspect-ratio:16/9;background:#000}
-  .live .body{padding:20px 24px 22px}
-  .live .num{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin:0 0 6px}
-  .live h2{margin:0 0 8px;font-size:22px;font-weight:700}
-  .live .tese{margin:0 0 14px;color:var(--muted);font-size:15px}
-  .live .tese b{color:var(--ink)}
-  .live .meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--mono);font-size:12px}
-  .live .meta span{color:var(--muted)}
-  .live .meta a{color:var(--code);text-decoration:none;border:1px solid rgba(46,196,182,.4);border-radius:99px;padding:5px 12px}
-  .live .meta a:hover{border-color:var(--code)}
-  footer{border-top:1px solid rgba(62,92,118,.4);padding:5vh 0 7vh;color:var(--muted);text-align:center;font-size:13.5px}
-  footer a{color:var(--accent);text-decoration:none;font-weight:600}
-
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="https://linnoff88-dev.github.io/arckhe-/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<header class="top"><div class="wrap">
-<a class="mark" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
-<span class="crumb">Lives 2026 · AI Services Business</span>
-</div></header>
-<section class="hero"><div class="wrap">
-<p class="kicker">7 lives · strategy block</p>
-<h1>The decisions that separate those who <em>bills</em> of those who quit</h1>
-<p class="lead">Seven short, direct videos about the strategic side <b>strategic</b> selling AI services: negotiation, pricing, what companies really buy, exit value, signal vs. noise, tools, and the sale the client didn’t ask for. Each live comes with a vertical version for Shorts/Reels.</p>
-</div></section>
-<div class="wrap"><div class="lives">
-<article class="live">
-<video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live09-negociacoes-16x9.mp4"></video>
-<div class="body">
-<p class="num">Live 01 · Negotiation</p>
-<h2>Anatomy of three real deals</h2>
-<p class="tese"><b>The signed contract is the beginning of the negotiation—not the end.</b> Cold outreach, a scope change during the call, and delivery under pressure, in three anonymized real cases.</p>
-<p class="meta"><span>3:02</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live09-negociacoes-9x16.mp4">vertical version ↓</a></p>
-</div>
-</article>
-<article class="live">
-<video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live10-precificacao-16x9.mp4"></video>
-<div class="body">
-<p class="num">Live 02 · Pricing</p>
-<h2>Stop charging by the hour</h2>
-<p class="tese"><b>Charging by the hour is a billing method, not a pricing strategy.</b> The product ladder, 3 proposal options, and upfront payment—the model that doubles your income in the first year.</p>
-<p class="meta"><span>3:18</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live10-precificacao-9x16.mp4">vertical version ↓</a></p>
-</div>
-</article>
-<article class="live">
-<video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live11-o-que-empresas-compram-16x9.mp4"></video>
-<div class="body">
-<p class="num">Live 03 · Strategy</p>
-<h2>What companies really buy in AI</h2>
-<p class="tese"><b>The product that sells isn’t the smartest—it’s the easiest to buy.</b> The three reductions, the signs that you’re still selling services, and narrative as infrastructure.</p>
-<p class="meta"><span>3:15</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live11-o-que-empresas-compram-9x16.mp4">vertical version ↓</a></p>
-</div>
-</article>
-<article class="live">
-<video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live12-build-to-sell-16x9.mp4"></video>
-<div class="body">
-<p class="num">Live 04 · Exit value</p>
-<h2>Build to Sell: How much is your agency worth?</h2>
-<p class="tese"><b>Building to sell and building to last are the same thing.</b> The 4 agency archetypes, the buyer’s spreadsheet, and the multiples—the same revenue, twice the value.</p>
-<p class="meta"><span>3:19</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live12-build-to-sell-9x16.mp4">vertical version ↓</a></p>
-</div>
-</article>
-<article class="live">
-<video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live13-o-que-importa-16x9.mp4"></video>
-<div class="body">
-<p class="num">Live 05 · Signal vs. noise</p>
-<h2>What really matters in AI right now</h2>
-<p class="tese"><b>The bubble isn’t AI—it’s the shallow way of selling AI.</b> Why 95% of pilots don’t show returns, who truly captured value, and the 4 questions to ask before spending 1 real.</p>
-<p class="meta"><span>3:35</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live13-o-que-importa-9x16.mp4">vertical version ↓</a></p>
-</div>
-</article>
-<article class="live">
-<video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live14-guerra-ferramentas-16x9.mp4"></video>
-<div class="body">
-<p class="num">Live 06 · Tools</p>
-<h2>The tools war: n8n vs Claude Code vs Make</h2>
-<p class="tese"><b>There’s no best tool—there’s the right one for the stage of the problem.</b> Where no-code breaks down, what a real agent is, and the maturity benchmark that settles the debate.</p>
-<p class="meta"><span>3:39</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live14-guerra-ferramentas-9x16.mp4">vertical version ↓</a></p>
-</div>
-</article>
-<article class="live">
-<video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live15-cliente-nao-pediu-ia-16x9.mp4"></video>
-<div class="body">
-<p class="num">Live 07 · Sales</p>
-<h2>The client didn’t ask for AI—and that’s why you sell more</h2>
-<p class="tese"><b>Don’t open a new account. Upgrade the account you already have.</b> The 4 practical upgrades and the change in how you ask that turns an old contract into new revenue.</p>
-<p class="meta"><span>3:34</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live15-cliente-nao-pediu-ia-9x16.mp4">vertical version ↓</a></p>
-</div>
-</article>
-</div></div>
-<footer><div class="wrap">
-  Complementary course series <a href="https://linnoff88-dev.github.io/arckhe-/curso-e-live/curso/" rel="noopener" target="_blank">How to Build an AI Services Business</a> · ARCKHÉ AI
-</div>
-<!-- ARCKHÉ-backlink:v1 -->
-<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Full details about this course on ARCKHÉ AI</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Guide: How to learn artificial intelligence</a></p>
-<!-- /ARCKHÉ-backlink:v1 -->
-</footer>
-</body>
-</html>
+<!DOCTYPE html> <html lang="en"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="utf-8"> <meta content="width=device-width,initial-scale=1" name="viewport"> <title>Lives 2026 — AI Services Business · ARCKHÉ AI</title> <style>:root{--bg:#0D1321;--panel:#1D2D44;--line:#3E5C76;--ink:#F0EBD8;--muted:#748CAB;--accent:#6C67BD;--code:#2EC4B6;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:ui-monospace,"JetBrains Mono","Cascadia Mono",monospace}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}header.top{padding:24px 0;border-bottom:1px solid rgba(62,92,118,.4)}header.top .wrap{display:flex;align-items:center;gap:10px}.mark{font-family:var(--mono);font-size:13px;letter-spacing:.1em;color:var(--accent);text-decoration:none;font-weight:700}.pro{background:var(--accent);color:#0d1321;border-radius:4px;padding:2px 7px;font-size:10px;font-weight:700;letter-spacing:.1em;text-decoration:none}.crumb{color:var(--muted);font-size:12px;font-family:var(--mono);border-left:1px solid var(--line);padding-left:10px}.hero{padding:9vh 0 6vh;position:relative;overflow:hidden}.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 45% at 80% 15%,rgba(255,195,0,.1),transparent 60%)}.hero .wrap{position:relative}.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}h1{font-size:clamp(32px,5.4vw,54px);line-height:1.06;letter-spacing:-.02em;margin:0 0 18px;max-width:20ch;font-weight:800}h1 em{font-style:normal;color:var(--accent)}.lead{font-size:clamp(16px,1.9vw,19px);color:var(--muted);max-width:56ch;margin:0}.lead b{color:var(--ink)}.lives{display:grid;gap:26px;padding:5vh 0 8vh}.live{background:var(--panel);border:1px solid rgba(62,92,118,.55);border-radius:18px;overflow:hidden}.live video{display:block;width:100%;aspect-ratio:16/9;background:#000}.live .body{padding:20px 24px 22px}.live .num{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin:0 0 6px}.live h2{margin:0 0 8px;font-size:22px;font-weight:700}.live .tese{margin:0 0 14px;color:var(--muted);font-size:15px}.live .tese b{color:var(--ink)}.live .meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--mono);font-size:12px}.live .meta span{color:var(--muted)}.live .meta a{color:var(--code);text-decoration:none;border:1px solid rgba(46,196,182,.4);border-radius:99px;padding:5px 12px}.live .meta a:hover{border-color:var(--code)}footer{border-top:1px solid rgba(62,92,118,.4);padding:5vh 0 7vh;color:var(--muted);text-align:center;font-size:13.5px}footer a{color:var(--accent);text-decoration:none;font-weight:600}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F6F1E7;--bg2:#EFE8D8;--panel:#FFFFFF;--ink:#2A2620;--ink-soft:#463F33;--muted:#736A58;--faint:#9A9182;--line:#E4DAC7;--line2:#D7CBB2;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-theme=sepia]{--bg:#ECE0C9;--bg2:#E4D6BB;--panel:#F5ECD7;--ink:#43331F;--ink-soft:#5A4A34;--muted:#7C6A50;--faint:#9C8A6C;--line:#D8C8A9;--line2:#C9B792;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito] .wrap{max-width:920px}html[data-line-width="70"],html[data-line-width=largo] .wrap{max-width:1240px}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <link href="https://linnoff88-dev.github.io/arckhe-/" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-/en/" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-/es/" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> </head> <body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6c67bd">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div> <header class="top"><div class="wrap"> <a class="mark" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">Arckhé</a>  <span class="crumb">Lives 2026 · AI Services Business</span> </div></header> <section class="hero"><div class="wrap"> <p class="kicker">7 lives · strategy block</p> <h1>The decisions that separate those who <em>bills</em> of those who quit</h1> <p class="lead">Seven short, direct videos about the strategic side <b>strategic</b> selling AI services: negotiation, pricing, what companies really buy, exit value, signal vs. noise, tools, and the sale the client didn’t ask for. Each live comes with a vertical version for Shorts/Reels.</p> </div></section> <div class="wrap"><div class="lives"> <article class="live"> <video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live09-negociacoes-16x9.mp4"></video> <div class="body"> <p class="num">Live 01 · Negotiation</p> <h2>Anatomy of three real deals</h2> <p class="tese"><b>The signed contract is the beginning of the negotiation—not the end.</b> Cold outreach, a scope change during the call, and delivery under pressure, in three anonymized real cases.</p> <p class="meta"><span>3:02</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live09-negociacoes-9x16.mp4">vertical version ↓</a></p> </div> </article> <article class="live"> <video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live10-precificacao-16x9.mp4"></video> <div class="body"> <p class="num">Live 02 · Pricing</p> <h2>Stop charging by the hour</h2> <p class="tese"><b>Charging by the hour is a billing method, not a pricing strategy.</b> The product ladder, 3 proposal options, and upfront payment—the model that doubles your income in the first year.</p> <p class="meta"><span>3:18</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live10-precificacao-9x16.mp4">vertical version ↓</a></p> </div> </article> <article class="live"> <video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live11-o-que-empresas-compram-16x9.mp4"></video> <div class="body"> <p class="num">Live 03 · Strategy</p> <h2>What companies really buy in AI</h2> <p class="tese"><b>The product that sells isn’t the smartest—it’s the easiest to buy.</b> The three reductions, the signs that you’re still selling services, and narrative as infrastructure.</p> <p class="meta"><span>3:15</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live11-o-que-empresas-compram-9x16.mp4">vertical version ↓</a></p> </div> </article> <article class="live"> <video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live12-build-to-sell-16x9.mp4"></video> <div class="body"> <p class="num">Live 04 · Exit value</p> <h2>Build to Sell: How much is your agency worth?</h2> <p class="tese"><b>Building to sell and building to last are the same thing.</b> The 4 agency archetypes, the buyer’s spreadsheet, and the multiples—the same revenue, twice the value.</p> <p class="meta"><span>3:19</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live12-build-to-sell-9x16.mp4">vertical version ↓</a></p> </div> </article> <article class="live"> <video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live13-o-que-importa-16x9.mp4"></video> <div class="body"> <p class="num">Live 05 · Signal vs. noise</p> <h2>What really matters in AI right now</h2> <p class="tese"><b>The bubble isn’t AI—it’s the shallow way of selling AI.</b> Why 95% of pilots don’t show returns, who truly captured value, and the 4 questions to ask before spending 1 real.</p> <p class="meta"><span>3:35</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live13-o-que-importa-9x16.mp4">vertical version ↓</a></p> </div> </article> <article class="live"> <video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live14-guerra-ferramentas-16x9.mp4"></video> <div class="body"> <p class="num">Live 06 · Tools</p> <h2>The tools war: n8n vs Claude Code vs Make</h2> <p class="tese"><b>There’s no best tool—there’s the right one for the stage of the problem.</b> Where no-code breaks down, what a real agent is, and the maturity benchmark that settles the debate.</p> <p class="meta"><span>3:39</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live14-guerra-ferramentas-9x16.mp4">vertical version ↓</a></p> </div> </article> <article class="live"> <video controls="" preload="metadata" src="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live15-cliente-nao-pediu-ia-16x9.mp4"></video> <div class="body"> <p class="num">Live 07 · Sales</p> <h2>The client didn’t ask for AI—and that’s why you sell more</h2> <p class="tese"><b>Don’t open a new account. Upgrade the account you already have.</b> The 4 practical upgrades and the change in how you ask that turns an old contract into new revenue.</p> <p class="meta"><span>3:34</span><a download="" href="https://github.com/linnoff88-dev/arckhe-lives2/releases/download/v1/live15-cliente-nao-pediu-ia-9x16.mp4">vertical version ↓</a></p> </div> </article> </div></div> <footer><div class="wrap"> Complementary course series <a href="https://linnoff88-dev.github.io/arckhe-/curso-e-live/curso/" rel="noopener" target="_blank">How to Build an AI Services Business</a> · Arckhé </div> <p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Full details about this course on Arckhé</a> · <a href="https://linnoff88-dev.github.io/arckhe-ai/" style="color:inherit;text-decoration:underline">Guide: How to learn artificial intelligence</a></p> </footer> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
