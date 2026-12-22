@@ -1,24 +1,24 @@
-[![arckhe-lives2 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lives2/)
-
 # arckhe-lives2 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-lives2](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lives2/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-lives2/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-lives2/](https://linnoff88-dev.github.io/arckhe-lives2/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `en`
+- `es`
+- `i18n`
+- `index.html`
 
-## Navegação
+## Na mesma família (N4)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-lives2/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-lives2)
+Outros projetos do núcleo **N4** — Radar Viral — vídeos 9:16 por nicho:
+
+- [radar-pautas](https://linnoff88-dev.github.io/arckhe-radar-pautas/guia/)
+- [rtexjp](https://linnoff88-dev.github.io/arckhe-rtexjp/guia/)
+- [advviral](https://linnoff88-dev.github.io/arckhe-advviral/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-lives2](https://github.com/linnoff88-dev/arckhe-lives2)
+ARCKHÉ AI · [arckhe-lives2](https://github.com/linnoff88-dev/arckhe-lives2)
